@@ -2,7 +2,7 @@
 
 Zaer's API for TypeScript and JavaScript: test a website with Zaer-simulated visitors, and read what got in their way.
 
-> **Beta.** This is version 0.1.0. Names and fields may still change before 1.0.
+> **Beta.** This is version 0.1.1. Names and fields may still change before 1.0.
 >
 > **New accounts open through a waitlist.** Ask for a place at [zaer.ai](https://zaer.ai/sign-in). You need an
 > account and a key to use this library, even for the free example.
