@@ -8,7 +8,7 @@ Zaer's API for TypeScript and JavaScript: test a website with Zaer-simulated vis
 > account and a key to use this library, even for the free example.
 
 ```bash
-npm install zaer
+npm install @zaer/sdk
 export ZAER_API_KEY=zaer_key_...    # zaer.ai, Account, Connections, Keys
 ```
 
@@ -17,7 +17,7 @@ Node.js 22.12 or newer. The types come with it (TypeScript 5.0 or newer), and it
 ## Try it free
 
 ```ts
-import Zaer from "zaer";
+import Zaer from "@zaer/sdk";
 
 const zaer = new Zaer();
 const run = await zaer.runs.get("example"); // the free example: no balance needed
@@ -31,7 +31,7 @@ for await (const issue of zaer.report.listIssues("example", { severity: "blocks_
 ## Test your own site
 
 ```ts
-import Zaer from "zaer";
+import Zaer from "@zaer/sdk";
 
 const zaer = new Zaer();
 const site = { address: "https://your-site.example", goal: "Buy a duvet cover", visitors: 10 };
@@ -60,7 +60,7 @@ console.log(run.score?.text); // a higher price throws PriceChangedError and spe
 ```ts
 import { createServer } from "node:http";
 import { text } from "node:stream/consumers";
-import { InvalidWebhookError, WebhookChecker } from "zaer";
+import { InvalidWebhookError, WebhookChecker } from "@zaer/sdk";
 
 const checker = new WebhookChecker("whsec_..."); // one for the whole app
 

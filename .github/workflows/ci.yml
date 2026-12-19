@@ -33,5 +33,5 @@ jobs:
           mkdir "$RUNNER_TEMP/app" && cd "$RUNNER_TEMP/app"
           npm init -y > /dev/null
           npm install "$RUNNER_TEMP"/zaer-*.tgz
-          node --input-type=module -e 'import Zaer from "zaer"; new Zaer({ apiKey: "zaer_key_test" })'
-          node --input-type=commonjs -e 'const { Zaer } = require("zaer"); new Zaer({ apiKey: "zaer_key_test" })'
+          node --input-type=module -e 'import Zaer from "@zaer/sdk"; new Zaer({ apiKey: "zaer_key_test" })'
+          node --input-type=commonjs -e 'const { Zaer } = require("@zaer/sdk"); new Zaer({ apiKey: "zaer_key_test" })'

@@ -1,5 +1,5 @@
 {
-  "name": "zaer",
+  "name": "@zaer/sdk",
   "version": "0.1.0",
   "description": "Zaer's API for TypeScript and Node.js: test a website with Zaer-simulated visitors and read the report.",
   "keywords": ["zaer", "usability", "testing", "ux", "website", "api"],
