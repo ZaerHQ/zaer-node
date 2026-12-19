@@ -1,0 +1,7 @@
+{
+ "secret": "whsec_YSB0ZXN0IHNlY3JldCBvZiB0aGlydHkgdHdvIGJ5Lg==",
+ "id": "msg_1",
+ "timestamp": "1794909605",
+ "signature": "v1,MlXM5LrSScACihbId4XQjIBIWb3mSmJspErolUCCoq0=",
+ "body": "{\"id\": \"evt_1\", \"type\": \"run.finished\", \"created_at\": \"2026-11-17T10:00:00Z\", \"data\": {\"run_id\": \"run_1\", \"note\": \"زائر\"}}"
+}

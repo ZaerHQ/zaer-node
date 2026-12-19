@@ -1,0 +1,136 @@
+{
+  "id": "example",
+  "kind": "web",
+  "state": "done",
+  "status": "done",
+  "address": "https://norrowby.example/",
+  "site": "norrowby.example",
+  "goal": "Buy a queen-size duvet cover for under $80",
+  "access": "full",
+  "visitors": {
+    "asked": 5,
+    "reached_goal": null,
+    "gave_up": null,
+    "stopped": null,
+    "setup": {
+      "count": 5,
+      "phones": 2,
+      "tablets": 0,
+      "choose": "zaer",
+      "description": null,
+      "each": []
+    }
+  },
+  "test_account": false,
+  "keep_pictures_inside": false,
+  "score": {
+    "value": 65,
+    "low": 63,
+    "high": 66,
+    "band": "needs_work",
+    "text": "65 · 63 to 66 · Needs work",
+    "previous": 47,
+    "change": 18,
+    "visits": 5,
+    "parts": [
+      {
+        "part": "reaching_the_goal",
+        "kept": 32.0,
+        "kept_low": 32.0,
+        "kept_high": 32.0,
+        "most": 40
+      },
+      {
+        "part": "how_the_visit_felt",
+        "kept": null,
+        "kept_low": 18.0,
+        "kept_high": 21.0,
+        "most": 30
+      },
+      {
+        "part": "issues_on_their_path",
+        "kept": 5.0,
+        "kept_low": 5.0,
+        "kept_high": 5.0,
+        "most": 20
+      },
+      {
+        "part": "coming_back",
+        "kept": 8.0,
+        "kept_low": 8.0,
+        "kept_high": 8.0,
+        "most": 10
+      }
+    ]
+  },
+  "no_score": null,
+  "top_issues": [
+    {
+      "id": "iss_9ecaaae7c1f75a47a7eafe7bcb8c2838",
+      "group": "expert_review",
+      "severity": "blocks_the_goal",
+      "title": "When a payment fails, checkout sends the visitor back to step 1 and empties every field they filled in.",
+      "status": "open"
+    },
+    {
+      "id": "iss_310ac6895baf52a9a5e4345ad405b96e",
+      "group": "expert_review",
+      "severity": "serious",
+      "title": "Shipping ($14.95) and a handling fee ($4.99) appear only on the payment step, so the $74 cover becomes $93.94 at the ve…",
+      "status": "partly_resolved"
+    },
+    {
+      "id": "iss_58a9e309f47d58fea96a7504b40c370c",
+      "group": "expert_review",
+      "severity": "minor",
+      "title": "The list of duvet covers shows no prices, only See options, so visitors open each cover to find out what it costs.",
+      "status": "resolved"
+    },
+    {
+      "id": "iss_dad3c6c4f72259d8a989198431465335",
+      "group": "expert_review",
+      "severity": "minor",
+      "title": "On phones, a Get 10% off pop-up covers the product page while visitors are choosing, and its close button is small and…",
+      "status": "open"
+    },
+    {
+      "id": "iss_84d9e5d57f6d5af4a3645cb20c6381e8",
+      "group": "expert_review",
+      "severity": "worth_a_look",
+      "title": "An empty Promo code box on the payment step makes people wonder whether they're missing a discount.",
+      "status": "wont_fix"
+    }
+  ],
+  "wins": 6,
+  "progress": null,
+  "draft": null,
+  "failure": null,
+  "refusal": null,
+  "counts": true,
+  "notices": [],
+  "price": {
+    "price_cents": 0,
+    "discount_cents": 0,
+    "charged_cents": 0,
+    "returned_cents": 0,
+    "returned_visitors": 0,
+    "from_team_cents": 0,
+    "from_promo_cents": 0,
+    "from_own_cents": 0,
+    "currency": "USD"
+  },
+  "started_by": {
+    "kind": "person",
+    "name": ""
+  },
+  "again_of": null,
+  "from_live": null,
+  "design": null,
+  "created_at": "2026-10-14T09:12:00Z",
+  "started_at": "2026-10-14T09:12:00Z",
+  "updated_at": "2026-10-14T09:35:00Z",
+  "finished_at": "2026-10-14T09:35:00Z",
+  "report_url": "https://zaer.ai/example",
+  "warnings": [],
+  "note": "Visitors are Zaer-simulated. Feelings and maps are a model's estimate."
+}

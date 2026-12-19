@@ -1,0 +1,37 @@
+# Tests every push to main and every pull request on each Node.js the library supports, and the packed package itself.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ["22", "24", "26"]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci
+      - run: npm run generate -- --check
+      - run: npm run typecheck
+      - run: npm test
+      - name: The packed package loads, with import and with require
+        run: |
+          npm pack --pack-destination "$RUNNER_TEMP"
+          mkdir "$RUNNER_TEMP/app" && cd "$RUNNER_TEMP/app"
+          npm init -y > /dev/null
+          npm install "$RUNNER_TEMP"/zaer-*.tgz
+          node --input-type=module -e 'import Zaer from "zaer"; new Zaer({ apiKey: "zaer_key_test" })'
+          node --input-type=commonjs -e 'const { Zaer } = require("zaer"); new Zaer({ apiKey: "zaer_key_test" })'

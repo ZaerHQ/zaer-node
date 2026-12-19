@@ -1,0 +1,505 @@
+{
+ "items": [
+  {
+   "id": "iss_9ecaaae7c1f75a47a7eafe7bcb8c2838",
+   "group": "expert_review",
+   "severity": "blocks_the_goal",
+   "title": "When a payment fails, checkout sends the visitor back to step 1 and empties every field they filled in.",
+   "what_happened": "Payment failed. Please enter your details again.",
+   "what_to_do": "Keep the address and contact details when a payment fails. Stay on the payment step and say what to fix next to the card field.",
+   "status": "open",
+   "status_settable": true,
+   "comment": null,
+   "check_again": false,
+   "pages": [
+    {
+     "id": "pag_1aa096dadc5061f8",
+     "address": "https://norrowby.example/checkout/address",
+     "name": "/checkout/address"
+    }
+   ],
+   "site_wide": false,
+   "struggled": null,
+   "moment": {
+    "visitor_id": "vis_17f8c3b29d4e4a65b0c18e2a6d5f4b98",
+    "step": 11,
+    "url": "https://zaer.ai/example/visits/17f8c3b2-9d4e-4a65-b0c1-8e2a6d5f4b98?step=11"
+   },
+   "suggested_copy": "The expiry date doesn't match your card. Check it and try again. We kept your address.",
+   "fix": null,
+   "fix_withheld": false,
+   "change": {
+    "kind": "copy",
+    "css": []
+   },
+   "why_it_matters": [
+    {
+     "tag": "trust",
+     "label": "Trust",
+     "text": "1 of 1 visitors said they didn't trust the site here."
+    },
+    {
+     "tag": "clarity",
+     "label": "Clarity",
+     "text": "1 of 1 visitors got stuck or confused here, and gave up."
+    }
+   ],
+   "rule": {
+    "id": "ZR-W3C-007",
+    "version": 1,
+    "title": "People don't have to type the same details twice",
+    "source": "W3C, WCAG 2.2: Redundant Entry",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html"
+   },
+   "heuristic": "error_recovery",
+   "outside_rules": false,
+   "element": "Payment failed. Please enter your details again.",
+   "quotes": [],
+   "cost": null,
+   "struggled_how": {
+    "stuck": 1,
+    "distrust": 1
+   },
+   "visitors": [
+    {
+     "visitor_id": "vis_17f8c3b29d4e4a65b0c18e2a6d5f4b98",
+     "name": "Emily Carter",
+     "step": 11,
+     "steps": [
+      11
+     ],
+     "screen": {
+      "id": "med_MGUxYzVhN2Q0YjJmNGM4ZTlhNmQzZjViN2UyYzFkOTA6MTdmOGMzYjItOWQ0ZS00YTY1LWIwYzEtOGUyYTZkNWY0Yjk4L3AtYWRkcmVzcy1lcnJvci5qcGc",
+      "url": "https://api.zaer.ai/v1/media/file/example-picture-1",
+      "width": 390,
+      "height": 844,
+      "expires_at": "2026-11-17T06:41:28Z"
+     },
+     "box": {
+      "x": 16.0,
+      "y": 136.0,
+      "w": 358.0,
+      "h": 42.0
+     }
+    }
+   ],
+   "check": null,
+   "was_this_right": null,
+   "joined": [],
+   "note": "Our AI review can miss some issues."
+  },
+  {
+   "id": "iss_310ac6895baf52a9a5e4345ad405b96e",
+   "group": "expert_review",
+   "severity": "serious",
+   "title": "Shipping ($14.95) and a handling fee ($4.99) appear only on the payment step, so the $74 cover becomes $93.94 at the ve…",
+   "what_happened": "Handling fee",
+   "what_to_do": "Show shipping on the product page and in the cart, and fold the handling fee into the price or drop it. The total in the cart should be what people pay.",
+   "status": "partly_resolved",
+   "status_settable": true,
+   "comment": "Shipping now shows in the cart (live 20 Oct). The handling fee stays for now.",
+   "check_again": true,
+   "pages": [
+    {
+     "id": "pag_3e929743a933799a",
+     "address": "https://norrowby.example/checkout/payment",
+     "name": "/checkout/payment"
+    }
+   ],
+   "site_wide": false,
+   "struggled": null,
+   "moment": {
+    "visitor_id": "vis_c42e9a186f3b4c7d8a215d9b0e7f3c86",
+    "step": 12,
+    "url": "https://zaer.ai/example/visits/c42e9a18-6f3b-4c7d-8a21-5d9b0e7f3c86?step=12"
+   },
+   "suggested_copy": "Shipping $14.95 · arrives in 2 days. No other fees.",
+   "fix": null,
+   "fix_withheld": false,
+   "change": {
+    "kind": "copy",
+    "css": []
+   },
+   "why_it_matters": [
+    {
+     "tag": "trust",
+     "label": "Trust",
+     "text": "4 of 5 visitors said they didn't trust the site here."
+    },
+    {
+     "tag": "clarity",
+     "label": "Clarity",
+     "text": "1 of 5 visitors got stuck here, reading the charges for 25 seconds."
+    }
+   ],
+   "rule": {
+    "id": "ZR-BAY-031",
+    "version": 1,
+    "title": "Every cost is shown before the last step",
+    "source": "Baymard Institute, Checkout Usability research",
+    "url": "https://baymard.com/research/checkout-usability"
+   },
+   "heuristic": null,
+   "outside_rules": false,
+   "element": "Handling fee",
+   "quotes": [],
+   "cost": null,
+   "struggled_how": {
+    "distrust": 4,
+    "stuck": 1
+   },
+   "visitors": [
+    {
+     "visitor_id": "vis_c42e9a186f3b4c7d8a215d9b0e7f3c86",
+     "name": "Patricia Hayes",
+     "step": 12,
+     "steps": [
+      12
+     ],
+     "screen": {
+      "id": "med_MGUxYzVhN2Q0YjJmNGM4ZTlhNmQzZjViN2UyYzFkOTA6YzQyZTlhMTgtNmYzYi00YzdkLThhMjEtNWQ5YjBlN2YzYzg2L2QtcGF5LmpwZw",
+      "url": "https://api.zaer.ai/v1/media/file/example-picture-2",
+      "width": 1440,
+      "height": 900,
+      "expires_at": "2026-11-17T06:41:28Z"
+     },
+     "box": {
+      "x": 1057.0,
+      "y": 258.0,
+      "w": 310.0,
+      "h": 44.0
+     }
+    }
+   ],
+   "check": {
+    "applied": true,
+    "improves": true,
+    "summary": "With shipping and the fee in the cart, the total on the payment step is the one visitors already saw. Nothing new appears at the end.",
+    "effects": [],
+    "before": null,
+    "after": null,
+    "gains": {
+     "readability": {
+      "before": null,
+      "after": null
+     },
+     "stands_out": {
+      "before": 0.22,
+      "after": 0.41
+     },
+     "tap_target": {
+      "before": null,
+      "after": null
+     },
+     "leads_to_goal": {
+      "before": null,
+      "after": null
+     },
+     "hard_to_find": {
+      "before": null,
+      "after": null
+     }
+    }
+   },
+   "was_this_right": null,
+   "joined": [],
+   "note": "Our AI review can miss some issues."
+  },
+  {
+   "id": "iss_58a9e309f47d58fea96a7504b40c370c",
+   "group": "expert_review",
+   "severity": "minor",
+   "title": "The list of duvet covers shows no prices, only See options, so visitors open each cover to find out what it costs.",
+   "what_happened": "See options",
+   "what_to_do": "Show the starting price on every card, such as From $58. When a size filter is on, show that size's price.",
+   "status": "resolved",
+   "status_settable": true,
+   "comment": "Prices now show on every card. Live since 19 Oct.",
+   "check_again": true,
+   "pages": [
+    {
+     "id": "pag_84c270194be9e691",
+     "address": "https://norrowby.example/bedding/duvet-covers",
+     "name": "/bedding/duvet-covers"
+    }
+   ],
+   "site_wide": false,
+   "struggled": null,
+   "moment": {
+    "visitor_id": "vis_e9b05d273c8a4f1ea6b20f4d7c9e1a53",
+    "step": 2,
+    "url": "https://zaer.ai/example/visits/e9b05d27-3c8a-4f1e-a6b2-0f4d7c9e1a53?step=2"
+   },
+   "suggested_copy": "From $58",
+   "fix": {
+    "selector": ".product-card .card-footer",
+    "fragile": true,
+    "css": null,
+    "old_text": "See options",
+    "new_text": "From $58",
+    "review_before_applying": true
+   },
+   "fix_withheld": false,
+   "change": {
+    "kind": "copy",
+    "css": []
+   },
+   "why_it_matters": [
+    {
+     "tag": "clarity",
+     "label": "Clarity",
+     "text": "3 of 5 visitors got stuck or confused here."
+    },
+    {
+     "tag": "trust",
+     "label": "Trust",
+     "text": "1 of 5 visitors went back and forth between the list and a cover to compare."
+    }
+   ],
+   "rule": {
+    "id": "ZR-BAY-012",
+    "version": 1,
+    "title": "Product lists show each product's price",
+    "source": "Baymard Institute, Product Lists & Filtering research",
+    "url": "https://baymard.com/research/product-lists"
+   },
+   "heuristic": "recognition_over_recall",
+   "outside_rules": false,
+   "element": "See options",
+   "quotes": [],
+   "cost": null,
+   "struggled_how": {
+    "stuck": 3,
+    "retried": 1
+   },
+   "visitors": [
+    {
+     "visitor_id": "vis_e9b05d273c8a4f1ea6b20f4d7c9e1a53",
+     "name": "Daniel Brooks",
+     "step": 2,
+     "steps": [
+      2
+     ],
+     "screen": {
+      "id": "med_MGUxYzVhN2Q0YjJmNGM4ZTlhNmQzZjViN2UyYzFkOTA6ZTliMDVkMjctM2M4YS00ZjFlLWE2YjItMGY0ZDdjOWUxYTUzL2QtbGlzdC5qcGc",
+      "url": "https://api.zaer.ai/v1/media/file/example-picture-3",
+      "width": 1440,
+      "height": 900,
+      "expires_at": "2026-11-17T06:41:28Z"
+     },
+     "box": {
+      "x": 304.0,
+      "y": 506.0,
+      "w": 75.0,
+      "h": 16.0
+     }
+    }
+   ],
+   "check": {
+    "applied": true,
+    "improves": true,
+    "summary": "With From $58 under each cover, a visitor can pick one under $80 straight from the list, without opening each one.",
+    "effects": [],
+    "before": null,
+    "after": null,
+    "gains": {
+     "readability": {
+      "before": null,
+      "after": null
+     },
+     "stands_out": {
+      "before": null,
+      "after": null
+     },
+     "tap_target": {
+      "before": null,
+      "after": null
+     },
+     "leads_to_goal": {
+      "before": 0.31,
+      "after": 0.63
+     },
+     "hard_to_find": {
+      "before": null,
+      "after": null
+     }
+    }
+   },
+   "was_this_right": null,
+   "joined": [],
+   "note": "Our AI review can miss some issues."
+  },
+  {
+   "id": "iss_dad3c6c4f72259d8a989198431465335",
+   "group": "expert_review",
+   "severity": "minor",
+   "title": "On phones, a Get 10% off pop-up covers the product page while visitors are choosing, and its close button is small and…",
+   "what_happened": "Get 10% off",
+   "what_to_do": "Don't open the sign-up box while someone is choosing. Offer it after the order, or as a small bar at the bottom, with a close button at least 44 px wide.",
+   "status": "open",
+   "status_settable": true,
+   "comment": null,
+   "check_again": false,
+   "pages": [
+    {
+     "id": "pag_8120394d3f72d76c",
+     "address": "https://norrowby.example/products/washed-linen-duvet-cover",
+     "name": "/products/washed-linen-duvet-cover"
+    }
+   ],
+   "site_wide": false,
+   "struggled": null,
+   "moment": {
+    "visitor_id": "vis_a7d3e2c481f64b0ab5d93e6f1c2a9b47",
+    "step": 2,
+    "url": "https://zaer.ai/example/visits/a7d3e2c4-81f6-4b0a-b5d9-3e6f1c2a9b47?step=2"
+   },
+   "suggested_copy": null,
+   "fix": null,
+   "fix_withheld": false,
+   "change": {
+    "kind": "layout",
+    "css": [
+     {
+      "property": "min-width",
+      "value": "44px"
+     },
+     {
+      "property": "min-height",
+      "value": "44px"
+     }
+    ]
+   },
+   "why_it_matters": [
+    {
+     "tag": "clarity",
+     "label": "Clarity",
+     "text": "2 of 2 visitors on phones got stuck or confused here."
+    }
+   ],
+   "rule": {
+    "id": "ZR-W3C-011",
+    "version": 1,
+    "title": "Things to tap are big enough for a finger",
+    "source": "W3C, WCAG 2.2: Target Size (Minimum)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+   },
+   "heuristic": "user_control",
+   "outside_rules": false,
+   "element": "Get 10% off",
+   "quotes": [],
+   "cost": null,
+   "struggled_how": {
+    "stuck": 2
+   },
+   "visitors": [
+    {
+     "visitor_id": "vis_a7d3e2c481f64b0ab5d93e6f1c2a9b47",
+     "name": "Marcus Bennett",
+     "step": 2,
+     "steps": [
+      2
+     ],
+     "screen": {
+      "id": "med_MGUxYzVhN2Q0YjJmNGM4ZTlhNmQzZjViN2UyYzFkOTA6YTdkM2UyYzQtODFmNi00YjBhLWI1ZDktM2U2ZjFjMmE5YjQ3L3AtcHJvZHVjdC1wb3B1cC5qcGc",
+      "url": "https://api.zaer.ai/v1/media/file/example-picture-4",
+      "width": 390,
+      "height": 844,
+      "expires_at": "2026-11-17T06:41:28Z"
+     },
+     "box": {
+      "x": 30.0,
+      "y": 306.0,
+      "w": 330.0,
+      "h": 232.0
+     }
+    }
+   ],
+   "check": null,
+   "was_this_right": null,
+   "joined": [],
+   "note": "Our AI review can miss some issues."
+  },
+  {
+   "id": "iss_84d9e5d57f6d5af4a3645cb20c6381e8",
+   "group": "expert_review",
+   "severity": "worth_a_look",
+   "title": "An empty Promo code box on the payment step makes people wonder whether they're missing a discount.",
+   "what_happened": "Promo code",
+   "what_to_do": "Fold the box behind a small Have a promo code? link.",
+   "status": "wont_fix",
+   "status_settable": true,
+   "comment": "Keeping it: our members get codes by email.",
+   "check_again": false,
+   "pages": [
+    {
+     "id": "pag_3e929743a933799a",
+     "address": "https://norrowby.example/checkout/payment",
+     "name": "/checkout/payment"
+    }
+   ],
+   "site_wide": false,
+   "struggled": null,
+   "moment": {
+    "visitor_id": "vis_a7d3e2c481f64b0ab5d93e6f1c2a9b47",
+    "step": 9,
+    "url": "https://zaer.ai/example/visits/a7d3e2c4-81f6-4b0a-b5d9-3e6f1c2a9b47?step=9"
+   },
+   "suggested_copy": "Have a promo code?",
+   "fix": null,
+   "fix_withheld": false,
+   "change": {
+    "kind": "copy",
+    "css": []
+   },
+   "why_it_matters": [
+    {
+     "tag": "trust",
+     "label": "Trust",
+     "text": "The rule's source says this sends some people off to search for a code."
+    }
+   ],
+   "rule": {
+    "id": "ZR-BAY-044",
+    "version": 1,
+    "title": "A coupon field doesn't pull people away from paying",
+    "source": "Baymard Institute, Checkout Usability research",
+    "url": "https://baymard.com/research/checkout-usability"
+   },
+   "heuristic": "minimalist_design",
+   "outside_rules": false,
+   "element": "Promo code",
+   "quotes": [],
+   "cost": null,
+   "struggled_how": {},
+   "visitors": [
+    {
+     "visitor_id": "vis_a7d3e2c481f64b0ab5d93e6f1c2a9b47",
+     "name": "Marcus Bennett",
+     "step": 9,
+     "steps": [
+      9
+     ],
+     "screen": {
+      "id": "med_MGUxYzVhN2Q0YjJmNGM4ZTlhNmQzZjViN2UyYzFkOTA6YTdkM2UyYzQtODFmNi00YjBhLWI1ZDktM2U2ZjFjMmE5YjQ3L3AtcGF5LmpwZw",
+      "url": "https://api.zaer.ai/v1/media/file/example-picture-5",
+      "width": 390,
+      "height": 844,
+      "expires_at": "2026-11-17T06:41:28Z"
+     },
+     "box": {
+      "x": 16.0,
+      "y": 390.0,
+      "w": 358.0,
+      "h": 42.0
+     }
+    }
+   ],
+   "check": null,
+   "was_this_right": null,
+   "joined": [],
+   "note": "Our AI review can miss some issues."
+  }
+ ],
+ "next_cursor": null
+}
